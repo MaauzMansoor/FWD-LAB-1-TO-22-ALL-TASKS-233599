@@ -1,0 +1,37 @@
+import PropTypes from 'prop-types';
+import { Project } from './Project';
+
+function ProjectForm({ project, onSave, onCancel }) {
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    onSave(new Project({ name: 'Updated Project' }));
+  };
+
+  return (
+    <form className="input-group vertical" onSubmit={handleSubmit}>
+      <label htmlFor="name">Project Name</label>
+      <input type="text" name="name" placeholder="enter name" defaultValue={project.name} />
+      <label htmlFor="description">Project Description</label>
+      <textarea name="description" placeholder="enter description" defaultValue={project.description} />
+      <label htmlFor="budget">Project Budget</label>
+      <input type="number" name="budget" placeholder="enter budget" defaultValue={project.budget} />
+      <label htmlFor="isActive">Active?</label>
+      <input type="checkbox" name="isActive" defaultChecked={project.isActive} />
+      <div className="input-group">
+        <button className="primary bordered medium">Save</button>
+        <span />
+        <button type="button" className="bordered medium" onClick={onCancel}>
+          cancel
+        </button>
+      </div>
+    </form>
+  );
+}
+
+ProjectForm.propTypes = {
+  project: PropTypes.instanceOf(Project),
+  onSave: PropTypes.func.isRequired,
+  onCancel: PropTypes.func.isRequired
+};
+
+export default ProjectForm;

@@ -1,0 +1,11 @@
+@import '../node_modules/mini.css/dist/mini-default.min.css';
+
+form {
+  min-width: 300px;
+}
+
+.error {
+  background-color: #dc3545;
+  color: white;
+  padding: 0.5rem;
+}

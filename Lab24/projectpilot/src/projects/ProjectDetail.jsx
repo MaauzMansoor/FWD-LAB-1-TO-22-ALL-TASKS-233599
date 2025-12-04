@@ -1,0 +1,33 @@
+import PropTypes from 'prop-types';
+import { Project } from './Project';
+
+function ProjectDetail({ project }) {
+  return (
+    <div className="row">
+      <div className="col-sm-6">
+        <div className="card large">
+          <img src={project.imageUrl} alt={project.name} />
+          <section className="section dark">
+            <h3 className="strong">
+              <strong>{project.name}</strong>
+            </h3>
+            <p>{project.description}</p>
+            <p>Budget: ${project.budget.toLocaleString()}</p>
+            <p>Signed: {project.contractSignedOn.toLocaleDateString()}</p>
+            <p>
+              <mark className="tertiary">
+                {project.isActive ? 'Active' : 'Inactive'}
+              </mark>
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+ProjectDetail.propTypes = {
+  project: PropTypes.instanceOf(Project).isRequired,
+};
+
+export default ProjectDetail;

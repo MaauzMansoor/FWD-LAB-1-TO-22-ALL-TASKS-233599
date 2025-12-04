@@ -1,0 +1,71 @@
+@import 'mini.css/dist/mini-default.min.css';
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+}
+
+header .logo {
+  margin-right: auto;
+}
+
+.card {
+  margin-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+}
+
+.card section {
+  padding: 15px;
+}
+
+.center-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+button.primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.error {
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}
+
+.error p {
+  color: #721c24;
+  margin: 0;
+}
+
+a.button.rounded.active {
+  background-color: var(--button-primary-back-color);
+  color: var(--button-primary-fore-color);
+}

@@ -1,0 +1,124 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Johnson - Kutch",
+      "description": "Fully-configurable intermediate framework. Ullam occaecati libero laudantium nihil voluptas omnis.",
+      "imageUrl": "/assets/placeimg_500_300_arch4.jpg",
+      "contractTypeId": 3,
+      "contractSignedOn": "2013-08-04T22:39:41.473Z",
+      "budget": 54637,
+      "isActive": false
+    },
+    {
+      "id": 2,
+      "name": "Wisozk Group",
+      "description": "Centralized content-based superstructure. Voluptate aut dicta velit ab quia eligendi est.",
+      "imageUrl": "/assets/placeimg_500_300_arch1.jpg",
+      "contractTypeId": 4,
+      "contractSignedOn": "2012-08-06T21:21:31.419Z",
+      "budget": 91638,
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Denesik LLC",
+      "description": "Re-contextualized dynamic moratorium. Aut nulla soluta numquam qui dolor architecto et.",
+      "imageUrl": "/assets/placeimg_500_300_arch12.jpg",
+      "contractTypeId": 6,
+      "contractSignedOn": "2016-06-26T18:24:01.706Z",
+      "budget": 29729,
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Tromp Inc",
+      "description": "Adaptive object-oriented capability. Sit voluptatem aut dolorem in et.",
+      "imageUrl": "/assets/placeimg_500_300_arch5.jpg",
+      "contractTypeId": 4,
+      "contractSignedOn": "2020-12-10T10:45:23.112Z",
+      "budget": 45000,
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "Koss and Sons",
+      "description": "De-engineered grid-enabled approach. Veniam dicta sint omnis porro doloribus.",
+      "imageUrl": "/assets/placeimg_500_300_arch11.jpg",
+      "contractTypeId": 2,
+      "contractSignedOn": "2017-02-18T09:12:14.512Z",
+      "budget": 67500,
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Murazik - Rath",
+      "description": "Multi-tiered zero defect open architecture. Voluptatem aut dolorem quibusdam.",
+      "imageUrl": "/assets/placeimg_500_300_arch10.jpg",
+      "contractTypeId": 5,
+      "contractSignedOn": "2018-07-22T14:33:45.221Z",
+      "budget": 82100,
+      "isActive": false
+    },
+    {
+      "id": 7,
+      "name": "Dickens - Beahan",
+      "description": "Front-line responsive toolset. Natus ut non architecto quas dolorem.",
+      "imageUrl": "/assets/placeimg_500_300_arch9.jpg",
+      "contractTypeId": 1,
+      "contractSignedOn": "2015-11-15T08:22:18.752Z",
+      "budget": 38900,
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "Hartmann Group",
+      "description": "Secured holistic projection. Et rerum doloribus officiis natus inventore.",
+      "imageUrl": "/assets/placeimg_500_300_arch2.jpg",
+      "contractTypeId": 3,
+      "contractSignedOn": "2019-03-28T16:41:52.889Z",
+      "budget": 55800,
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "name": "Bayer LLC",
+      "description": "Universal composite intranet. Sapiente quia magnam suscipit dicta in.",
+      "imageUrl": "/assets/placeimg_500_300_arch6.jpg",
+      "contractTypeId": 2,
+      "contractSignedOn": "2021-01-05T11:28:36.447Z",
+      "budget": 72300,
+      "isActive": true
+    },
+    {
+      "id": 10,
+      "name": "Fritsch - Sanford",
+      "description": "Horizontal mobile matrices. Impedit dolorem esse ipsum itaque ratione.",
+      "imageUrl": "/assets/placeimg_500_300_arch7.jpg",
+      "contractTypeId": 4,
+      "contractSignedOn": "2014-09-12T07:55:29.663Z",
+      "budget": 44200,
+      "isActive": false
+    },
+    {
+      "id": 11,
+      "name": "Rohan - Luettgen",
+      "description": "Customer-focused optimizing groupware. Fugit quam consequuntur repudiandae veniam.",
+      "imageUrl": "/assets/placeimg_500_300_arch8.jpg",
+      "contractTypeId": 5,
+      "contractSignedOn": "2020-05-17T13:19:48.335Z",
+      "budget": 61400,
+      "isActive": true
+    },
+    {
+      "id": 12,
+      "name": "Weber - Farrell",
+      "description": "Ergonomic bifurcated throughput. Nihil impedit quia porro est adipisci.",
+      "imageUrl": "/assets/placeimg_500_300_arch3.jpg",
+      "contractTypeId": 6,
+      "contractSignedOn": "2016-12-03T19:08:17.924Z",
+      "budget": 48700,
+      "isActive": true
+    }
+  ]
+}
